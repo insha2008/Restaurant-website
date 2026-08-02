@@ -12,3 +12,14 @@ h1 {
 p {
     font-size: 18px;
 }
+nav {
+    background-color: #f5d6b3;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #8b4513;
+    margin: 5px;
+}
